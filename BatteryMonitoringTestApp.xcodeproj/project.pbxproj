@@ -6,13 +6,31 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		74ABFD492E451082006FD9D6 /* BatteryMonitoringModule in Frameworks */ = {isa = PBXBuildFile; productRef = 74ABFD482E451082006FD9D6 /* BatteryMonitoringModule */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		74ABFD342E450E0E006FD9D6 /* BatteryMonitoringTestApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BatteryMonitoringTestApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		74ABFD432E450E28006FD9D6 /* Exceptions for "BatteryMonitoringTestApp" folder in "BatteryMonitoringTestApp" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				BatteryMonitoringModule,
+				Info.plist,
+			);
+			target = 74ABFD332E450E0E006FD9D6 /* BatteryMonitoringTestApp */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		74ABFD362E450E0E006FD9D6 /* BatteryMonitoringTestApp */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				74ABFD432E450E28006FD9D6 /* Exceptions for "BatteryMonitoringTestApp" folder in "BatteryMonitoringTestApp" target */,
+			);
 			path = BatteryMonitoringTestApp;
 			sourceTree = "<group>";
 		};
@@ -23,6 +41,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				74ABFD492E451082006FD9D6 /* BatteryMonitoringModule in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +84,7 @@
 			);
 			name = BatteryMonitoringTestApp;
 			packageProductDependencies = (
+				74ABFD482E451082006FD9D6 /* BatteryMonitoringModule */,
 			);
 			productName = BatteryMonitoringTestApp;
 			productReference = 74ABFD342E450E0E006FD9D6 /* BatteryMonitoringTestApp.app */;
@@ -94,6 +114,9 @@
 			);
 			mainGroup = 74ABFD2B2E450E0E006FD9D6;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				74ABFD472E451082006FD9D6 /* XCLocalSwiftPackageReference "BatteryMonitoringTestApp/BatteryMonitoringModule" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 74ABFD352E450E0E006FD9D6 /* Products */;
 			projectDirPath = "";
@@ -256,11 +279,13 @@
 				DEVELOPMENT_TEAM = HPU59MA6X6;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BatteryMonitoringTestApp/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -284,11 +309,13 @@
 				DEVELOPMENT_TEAM = HPU59MA6X6;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BatteryMonitoringTestApp/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -324,6 +351,20 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		74ABFD472E451082006FD9D6 /* XCLocalSwiftPackageReference "BatteryMonitoringTestApp/BatteryMonitoringModule" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = BatteryMonitoringTestApp/BatteryMonitoringModule;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		74ABFD482E451082006FD9D6 /* BatteryMonitoringModule */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = BatteryMonitoringModule;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 74ABFD2C2E450E0E006FD9D6 /* Project object */;
 }

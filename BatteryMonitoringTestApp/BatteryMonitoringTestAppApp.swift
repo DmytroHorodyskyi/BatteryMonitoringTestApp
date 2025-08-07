@@ -6,12 +6,18 @@
 //
 
 import SwiftUI
+import BatteryMonitoringModule
 
 @main
 struct BatteryMonitoringTestAppApp: App {
+    
+    //MARK: Properties
+    let batteryMonitoringManager = BatteryMonitoringManagerImpl()
+    
+    //MARK: Body
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            TestView(batteryMonitoringManager: batteryMonitoringManager)
         }
     }
 }
